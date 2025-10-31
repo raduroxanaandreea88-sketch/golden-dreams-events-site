@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Golden Dreams Events</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="#acasa" class="brand">
+        <img src="assets/logo.jpg" alt="Golden Dreams Events logo" />
+        <span>Golden Dreams Events</span>
+      </a>
+      <nav class="nav">
+        <a href="#despre">Despre</a>
+        <a href="#servicii">Servicii</a>
+        <a href="#brosura">Broșură</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="acasa" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <h1>Transformăm visele în <span class="accent">evenimente memorabile</span></h1>
+      <p>Eleganță, emoție și perfecțiune pentru fiecare moment important.</p>
+      <div class="cta-row">
+        <a href="#contact" class="btn btn-primary">Solicită ofertă</a>
+        <a href="#servicii" class="btn btn-ghost">Vezi serviciile</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="despre" class="section">
+    <div class="container grid-2">
+      <div>
+        <h2>Despre noi</h2>
+        <p>La <strong>Golden Dreams Events</strong>, fiecare proiect devine o poveste spusă cu stil, emoție și eleganță.</p>
+        <ul class="features">
+          <li>Concept personalizat & planificare completă</li>
+          <li>Coordonare la fața locului</li>
+          <li>Furnizori selectați & logistică fără griji</li>
+        </ul>
+      </div>
+      <div class="media">
+        <img src="assets/pliant1.jpg" alt="Eveniment elegant - masă aranjată în tonuri aurii">
+      </div>
+    </div>
+  </section>
+
+  <section id="servicii" class="section alt">
+    <div class="container">
+      <h2>Serviciile noastre</h2>
+      <div class="cards">
+        <article class="card"><h3>Nunți</h3><p>Nuntă perfectă, cap-coadă.</p></article>
+        <article class="card"><h3>Botezuri</h3><p>Atmosferă caldă și elegantă.</p></article>
+        <article class="card"><h3>Petreceri</h3><p>Private parties & aniversări.</p></article>
+        <article class="card"><h3>Corporate</h3><p>Lansări, conferințe, team events.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="brosura" class="section">
+    <div class="container">
+      <h2>Broșură & Catalog</h2>
+      <div class="flipbook-wrap">
+        <iframe title="Broșură Golden Dreams Events"
+                src="https://heyzine.com/flip-book/324e5ca280.html"
+                loading="lazy" allowfullscreen></iframe>
+      </div>
+      <p class="center">
+        <a class="btn btn-primary" href="assets/Catalog_GDE_web.pdf" target="_blank" rel="noopener noreferrer">
+          📘 <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/PDF_file_icon.svg" alt="PDF" style="width:20px;vertical-align:middle;margin-right:6px;">Catalog de prezentare – Golden Dreams Events
+        </a>
+      </p>
+      <p class="center">Dacă nu se încarcă, <a href="https://heyzine.com/flip-book/324e5ca280.html" target="_blank" rel="noopener">deschide broșura într-o filă nouă</a>.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section alt">
+    <div class="container grid-2">
+      <div>
+        <h2>Contact</h2>
+        <ul class="contact-list">
+          <li><span>Telefon:</span> <a href="tel:+40213365890">021 336 5890</a></li>
+          <li><span>Email:</span> <a href="mailto:fe.goldendreamsevents@gmail.com">fe.goldendreamsevents@gmail.com</a></li>
+          <li><span>Adresă:</span> Calea Șerban Vodă 280</li>
+        </ul>
+      </div>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Mulțumim! Vă vom contacta în curând.'); this.reset();">
+        <div class="row">
+          <label>Nume<input required type="text" placeholder="Numele tău" /></label>
+          <label>Email<input required type="email" placeholder="exemplu@email.com" /></label>
+        </div>
+        <label>Mesaj<textarea required rows="5" placeholder="Spune-ne despre evenimentul tău"></textarea></label>
+        <button class="btn btn-primary" type="submit">Trimite mesaj</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="brand-col"><img src="assets/logo.jpg" alt="" /><p>Eleganță. Emoție. Perfecțiune.</p></div>
+      <nav class="footer-nav">
+        <a href="#acasa">Acasă</a>
+        <a href="#despre">Despre</a>
+        <a href="#servicii">Servicii</a>
+        <a href="#brosura">Broșură</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="legal"><small>&copy; 2025 Golden Dreams Events.</small></div>
+    </div>
+  </footer>
+  <button class="back-to-top" aria-label="Înapoi sus">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

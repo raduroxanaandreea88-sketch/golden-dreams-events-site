@@ -1,0 +1,1 @@
+const toTop=document.querySelector('.back-to-top');window.addEventListener('scroll',()=>{toTop.classList.toggle('show',window.scrollY>600)});toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
